@@ -1,0 +1,148 @@
+{
+  "camera_index": 0,
+  "gesture_hold_seconds": 0.35,
+  "cooldown_seconds": 2.0,
+  "night_vision": false,
+  "gamma": 2.0,
+  "brightness": 20,
+  "contrast": 1.2,
+  "camera_resolution": "1280x720",
+  "face_presence_gate": true,
+  "bindings": {
+    "LEFT:THUMB_UP": {
+      "action": "none",
+      "target": "",
+      "hold_seconds": 0.35
+    },
+    "LEFT:PINKY": {
+      "action": "none",
+      "target": "",
+      "hold_seconds": 0.35
+    },
+    "LEFT:ONE": {
+      "action": "none",
+      "target": "",
+      "hold_seconds": 0.35
+    },
+    "LEFT:PEACE": {
+      "action": "none",
+      "target": "",
+      "hold_seconds": 0.35
+    },
+    "LEFT:THREE": {
+      "action": "none",
+      "target": "",
+      "hold_seconds": 0.35
+    },
+    "LEFT:FOUR": {
+      "action": "none",
+      "target": "",
+      "hold_seconds": 0.35
+    },
+    "LEFT:OPEN_PALM": {
+      "action": "none",
+      "target": "",
+      "hold_seconds": 0.35
+    },
+    "LEFT:FIST": {
+      "action": "none",
+      "target": "",
+      "hold_seconds": 0.35
+    },
+    "RIGHT:THUMB_UP": {
+      "action": "none",
+      "target": "",
+      "hold_seconds": 0.35
+    },
+    "RIGHT:PINKY": {
+      "action": "none",
+      "target": "",
+      "hold_seconds": 0.35
+    },
+    "RIGHT:ONE": {
+      "action": "none",
+      "target": "",
+      "hold_seconds": 0.35
+    },
+    "RIGHT:PEACE": {
+      "action": "none",
+      "target": "",
+      "hold_seconds": 0.35
+    },
+    "RIGHT:THREE": {
+      "action": "none",
+      "target": "",
+      "hold_seconds": 0.35
+    },
+    "RIGHT:FOUR": {
+      "action": "none",
+      "target": "",
+      "hold_seconds": 0.35
+    },
+    "RIGHT:OPEN_PALM": {
+      "action": "none",
+      "target": "",
+      "hold_seconds": 0.35
+    },
+    "RIGHT:FIST": {
+      "action": "none",
+      "target": "",
+      "hold_seconds": 0.35
+    },
+    "BOTH:THUMB_UP": {
+      "action": "none",
+      "target": "",
+      "hold_seconds": 0.35
+    },
+    "BOTH:PINKY": {
+      "action": "none",
+      "target": "",
+      "hold_seconds": 0.35
+    },
+    "BOTH:ONE": {
+      "action": "none",
+      "target": "",
+      "hold_seconds": 0.35
+    },
+    "BOTH:PEACE": {
+      "action": "none",
+      "target": "",
+      "hold_seconds": 0.35
+    },
+    "BOTH:THREE": {
+      "action": "none",
+      "target": "",
+      "hold_seconds": 0.35
+    },
+    "BOTH:FOUR": {
+      "action": "none",
+      "target": "",
+      "hold_seconds": 0.35
+    },
+    "BOTH:OPEN_PALM": {
+      "action": "none",
+      "target": "",
+      "hold_seconds": 0.35
+    },
+    "BOTH:FIST": {
+      "action": "none",
+      "target": "",
+      "hold_seconds": 0.35
+    }
+  },
+  "language": "en",
+  "face_tracking_enabled": true,
+  "inference_width": 384,
+  "scripts": [],
+  "hand_overlay_hold_seconds": 0.0,
+  "mirror_camera": true,
+  "virtual_camera_enabled": true,
+  "capture_size": "medium",
+  "image_quality": 50,
+  "schema_version": 2,
+  "camera_fps": 30,
+  "hand_overlay_enabled": true,
+  "swap_hand_sides": false,
+  "theme": "dark",
+  "camera_id": ""
+}
