@@ -1,34 +1,29 @@
 # Streamer Camera Control
 
-A Windows application for controlling your computer via gestures using a webcam. Features include hand tracking, optional face detection, a live preview, gesture-to-action mapping, and the ability to execute custom scripts.
+A Windows application that allows you to control your computer using gestures recognized via a webcam. Features include hand tracking, optional face recognition, a real-time preview, gesture-to-action mapping, and the ability to execute custom scripts.
 
-## Requirements
+## System Requirements
 
-- Windows 10 (22H2 recommended) or Windows 11, 64-bit.
-- Python 3.12 x64 (the installer will automatically attempt to install Python 3.12 via Winget if it is not already present).
+- Windows 10 (version 22H2 recommended) or Windows 11 (64-bit versions).
+- Python 3.12 x64 (if Python 3.12 is not already installed, the installer will attempt to install it automatically using Winget).
 - A webcam.
 
 ## Installation and Launch
 
-1. Download and extract the archive into a folder.
-2. Run `INSTALL.bat` and wait for the setup to complete (1–2 minutes).
-3. Restart pc.
-4. Launch the application using `START.vbs`.
+1. Download the archive and extract its contents into a folder.
+2. Run the `INSTALL.bat` file and wait for the setup process to complete (this will take 1–2 minutes).
+3. Restart your computer (if necessary).
+4. Launch the application using the shortcut or the `START.vbs` file.
 
 ## Custom Scripts
 
-The application supports `.ahk`, `.exe`, `.bat`, and `.cmd` files. You can add files via the selection dialog or by dragging and dropping them into the **My scripts** list. For `.ahk` scripts, AutoHotkey must be installed, or the file association must be correctly configured.
+The application supports files with the following extensions: `.ahk`, `.exe`, `.bat`, and `.cmd`. You can add files via the selection dialog or simply by dragging and dropping them into the **My scripts** list. To run `.ahk` scripts, you must have AutoHotkey installed or have the file associations correctly configured in your system. ## Troubleshooting
 
-## Troubleshooting
-
-- **Physical camera fails to open:** Close other applications that may be using the webcam, check your Windows privacy/permission settings, or try a different camera index.
-- **Virtual camera fails to start:** Re-run `INSTALL.bat` and approve the administrator prompt, then restart both Streamer Camera Control and the target application.
+- **Unable to open the physical camera:** Close other applications that might be using the webcam, check your Windows privacy/permission settings, or try changing the camera index.
 - Do not extract the project into a folder path that contains Cyrillic characters or special symbols.
 
 ## Virtual Camera (OBS / Discord / Zoom)
 
-1. The project includes the Unity Capture driver (a DirectShow filter), which registers in Windows under the name **Streamer Camera Control**. When you run `INSTALL.bat` for the first time, it will install the necessary Python dependencies and request administrator privileges to register the virtual camera. If a Windows UAC prompt appears, please grant permission for the installation. Once installed, restart OBS, Discord, and any other applications so they can refresh their list of available cameras.
+1. The project includes the Unity Capture driver (a DirectShow filter), which is registered in the Windows system under the name **Streamer Camera Control**. When you run `INSTALL.bat` for the first time, the program will install the necessary Python dependencies and request administrator privileges to register the virtual camera. If a User Account Control (UAC) prompt appears, please grant permission to proceed with the installation. After installation, restart OBS, Discord, and any other applications so they can refresh their list of available cameras.
 
-2. In OBS, add a **Video Capture Device** source and select **Streamer Camera Control**. Choose the same device in Discord or Zoom. Note that the application itself will be using your physical webcam. Do not use the "OBS Virtual Camera" feature to receive frames from Streamer Camera Control; the OBS Virtual Camera is intended for outputting your OBS scene to other applications.
-
-3. You can manually remove the driver by running `assets\virtual_camera\UninstallDriver.bat` (administrator privileges required). The driver files and license information are located in the `assets\virtual_camera` directory; specific license details can be found in `THIRD_PARTY_NOTICES.txt`.
+2. In OBS, add a **Video Capture Device** source and select **Streamer Camera Control**. Select the same device in Discord or Zoom. Note that the application itself will use your physical webcam. Do not use the "OBS Virtual Camera" feature to capture the output from Streamer Camera Control; "OBS Virtual Camera" is intended for sending an OBS scene to other applications.
